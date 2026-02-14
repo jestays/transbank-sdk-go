@@ -1,4 +1,4 @@
-![Gopher Pay](https://plvvvfsabjjcaadqfygn.supabase.co/storage/v1/object/public/assets/banner-gopher-pay.png)
+![Gopher Pay](https://raw.githubusercontent.com/jestays/cdn/refs/heads/main/banner-gopher-pay.png)
 
 ![Go](https://github.com/jestays/transbank-sdk-go/actions/workflows/go.yml/badge.svg?branch=main)
 ![Go Version](https://img.shields.io/github/go-mod/go-version/jestays/transbank-sdk-go)
