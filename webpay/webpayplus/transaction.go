@@ -4,7 +4,7 @@ import (
 	"context"
 	"fmt"
 
-	"github.com/jestay/transbank-sdk-go/common"
+	"github.com/jestays/transbank-sdk-go/common"
 )
 
 // Transaction provides methods to interact with Webpay Plus transactions.

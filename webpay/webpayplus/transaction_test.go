@@ -10,7 +10,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/jestay/transbank-sdk-go/common"
+	"github.com/jestays/transbank-sdk-go/common"
 )
 
 type capturedRequest struct {

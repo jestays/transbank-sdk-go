@@ -1,4 +1,9 @@
 ![Gopher Pay](https://plvvvfsabjjcaadqfygn.supabase.co/storage/v1/object/public/assets/banner-gopher-pay.png)
+
+![Go](https://github.com/jestays/transbank-sdk-go/actions/workflows/go.yml/badge.svg?branch=main)
+![Go Version](https://img.shields.io/github/go-mod/go-version/jestays/transbank-sdk-go)
+[![Go Reference](https://pkg.go.dev/badge/github.com/jestays/transbank-sdk-go.svg)](https://pkg.go.dev/github.com/jestays/transbank-sdk-go)
+![License](https://img.shields.io/github/license/jestays/transbank-sdk-go)
     
 SDK no oficial de Webpay Plus para Go. Permite crear, confirmar, consultar estado y reembolsar transacciones usando la API de Transbank.
 
@@ -13,7 +18,7 @@ SDK no oficial de Webpay Plus para Go. Permite crear, confirmar, consultar estad
 ## Instalacion
 
 ```bash
-go get github.com/jestay/transbank-sdk-go
+go get github.com/jestays/transbank-sdk-go
 ```
 
 ## Quickstart
@@ -25,7 +30,7 @@ import (
     "context"
     "fmt"
 
-    "github.com/jestay/transbank-sdk-go/webpay/webpayplus"
+    "github.com/jestays/transbank-sdk-go/webpay/webpayplus"
 )
 
 func main() {
@@ -75,8 +80,8 @@ tx := webpayplus.TransactionBuilder.BuildForProduction(commerceCode, apiKey)
 import (
     "time"
 
-    "github.com/jestay/transbank-sdk-go/common"
-    "github.com/jestay/transbank-sdk-go/webpay/webpayplus"
+    "github.com/jestays/transbank-sdk-go/common"
+    "github.com/jestays/transbank-sdk-go/webpay/webpayplus"
 )
 
 opts := common.NewWebpayOptions(commerceCode, apiKey, common.Integration).

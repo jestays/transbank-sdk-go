@@ -16,8 +16,8 @@ import (
 	"log"
 	"time"
 
-	"github.com/jestay/transbank-sdk-go/common"
-	"github.com/jestay/transbank-sdk-go/webpay/webpayplus"
+	"github.com/jestays/transbank-sdk-go/common"
+	"github.com/jestays/transbank-sdk-go/webpay/webpayplus"
 )
 
 func main() {
